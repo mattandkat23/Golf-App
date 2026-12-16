@@ -1,65 +1,65 @@
 {
- "generatedAt": "2026-12-15T07:43:06.436Z",
+ "generatedAt": "2026-12-16T04:46:25.226Z",
  "sources": {
   "usk-austin": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284862/austin: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38sGLyedjW3bnBwgDC3\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284862/austin: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oCpcACdP7kEZCs2nM3\"}"
   },
   "usk-dallas": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
-   "eventCount": 4,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284874/dallas: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38szQK8RuPnntKhshSB\"}"
+   "eventCount": 3,
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284874/dallas: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oDX512cNG7QXqbjRkw\"}"
   },
   "usk-houston": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284880/houston: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38tmXwHJcn38AQFf53o\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284880/houston: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oEGRCrU4cTFTHwKVHB\"}"
   },
   "usk-san-antonio": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284902/san-antonio: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38uV7k1ocmUCxQBRNzL\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284902/san-antonio: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oEyaxhazuBtEcDyRjg\"}"
   },
   "usk-el-paso": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 1,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/496853/el-paso: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38vD2e9SXMozDSurWvB\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/496853/el-paso: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oFjVQy2yFvMvSTNNY6\"}"
   },
   "usk-state": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/state: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38vtauYswDw2AT9uRKh\"} | https://tournaments.uskidsgolf.com/tournaments/state/find-tournament/link-2025-26-schedule: 401 {\"type\":\"erro"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/state: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oGQgMHrtprcf3YS1CS\"} | https://tournaments.uskidsgolf.com/tournaments/state/find-tournament/link-2025-26-schedule: 401 {\"type\":\"erro"
   },
   "usk-regional": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": true,
    "eventCount": 12,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/regional: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci38yqc9SDweqG2LkPmoV\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/regional: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oKNMnVRvyXCr4AfENA\"}"
   },
   "usk-world": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://tournaments.uskidsgolf.com/tournaments: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci391Ke9TbUpWpkBYqy1b\"} | https://tournaments.uskidsgolf.com/sitemap: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"i"
+   "error": "https://tournaments.uskidsgolf.com/tournaments: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oLsieuccHbHr3KLQ77\"} | https://tournaments.uskidsgolf.com/sitemap: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"i"
   },
   "tga-ljt": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 1,
-   "error": "https://txga.org/ljt-landing-3/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci393fDvgEgfNvcWCq5mG\"} | https://txga.org/2026-event-calendar/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\""
+   "error": "https://txga.org/ljt-landing-3/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oPE7onWW7BWmBdcKsr\"} | https://txga.org/2026-event-calendar/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\""
   },
   "hjgt": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.hjgt.org/Tournament: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci395FGpdQnPcQ3CgGda8\"}"
+   "error": "https://tournaments.hjgt.org/Tournament: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oQoaUqbY9FTNUYyt1t\"}"
   },
   "stpga-prestige": {
    "checkedAt": "2026-10-11T18:23:18.055Z",
@@ -97,10 +97,10 @@
    "eventCount": 25
   },
   "under-armour": {
-   "checkedAt": "2026-12-15T07:43:06.436Z",
+   "checkedAt": "2026-12-16T04:46:25.226Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://www.uagolftour.com/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci392WT4Chepph8fhyWUL\"}"
+   "error": "https://www.uagolftour.com/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4oN4UqqGEw9FmqJXtdz\"}"
   },
   "ajga-invitational": {
    "checkedAt": "2026-10-11T21:21:30.719Z",
@@ -119,211 +119,6 @@
   }
  },
  "events": [
-  {
-   "id": "ntpga-majors-2026-11-14-2xu0ih",
-   "tourId": "ntpga-majors",
-   "name": "AAT: Srixon/Cleveland Plano Showdown",
-   "startDate": "2026-11-14",
-   "endDate": "2026-11-15",
-   "courseName": "Watters Creek",
-   "city": "Plano",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "stpga-prestige-2026-11-14-udkdax",
-   "tourId": "stpga-prestige",
-   "name": "PT - The Gobbler Cup",
-   "startDate": "2026-11-14",
-   "endDate": "2026-11-15",
-   "courseName": "Stonebridge at Newport",
-   "city": "Crosby",
-   "entryFee": 260,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "usk-houston-2026-11-15-15z0ey5",
-   "tourId": "usk-houston",
-   "name": "Blackhorse Golf Club",
-   "startDate": "2026-11-15",
-   "courseName": "Blackhorse Golf Club",
-   "registrationDeadline": "2026-11-12",
-   "url": "https://tournaments.uskidsgolf.com/tournaments/local/find-tournament/519079/blackhorse-golf-club",
-   "level": "Local"
-  },
-  {
-   "id": "usk-austin-2026-11-15-aamb0h",
-   "tourId": "usk-austin",
-   "name": "Jimmy Clay Golf Course",
-   "startDate": "2026-11-15",
-   "courseName": "Jimmy Clay Golf Course",
-   "registrationDeadline": "2026-11-12",
-   "url": "https://tournaments.uskidsgolf.com/tournaments/local/find-tournament/519220/jimmy-clay-golf-course",
-   "level": "Local"
-  },
-  {
-   "id": "stpga-junior-links-2026-11-15-1odxlj7",
-   "tourId": "stpga-junior-links",
-   "name": "Junior Links - April Sound Country Club",
-   "startDate": "2026-11-15",
-   "courseName": "April Sound CC",
-   "city": "Montgomery",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-junior-links-2026-11-15-1jhbj01",
-   "tourId": "stpga-junior-links",
-   "name": "Junior Links - Forest Creek GC",
-   "startDate": "2026-11-15",
-   "courseName": "Forest Creek",
-   "city": "Round Rock",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-junior-links-2026-11-15-bdhj8",
-   "tourId": "stpga-junior-links",
-   "name": "Junior Links - Llano Grande Resort & GC",
-   "startDate": "2026-11-15",
-   "courseName": "Llano Grande CC",
-   "city": "Mercedes",
-   "entryFee": 35,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-junior-tour-2026-11-15-1aazyj9",
-   "tourId": "stpga-junior-tour",
-   "name": "Junior Tour - Legacy Hills GC",
-   "startDate": "2026-11-15",
-   "courseName": "Legacy Hills GC",
-   "city": "Georgetown",
-   "entryFee": 70,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-junior-tour-2026-11-15-11qr707",
-   "tourId": "stpga-junior-tour",
-   "name": "Junior Tour - Llano Grande Golf Club",
-   "startDate": "2026-11-15",
-   "courseName": "Llano Grande CC",
-   "city": "Mercedes",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-junior-tour-2026-11-15-wdmhnz",
-   "tourId": "stpga-junior-tour",
-   "name": "Junior Tour - Olympia Hills GC",
-   "startDate": "2026-11-15",
-   "courseName": "Olympia Hills GCC",
-   "city": "Universal City",
-   "entryFee": 70,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-little-linksters-2026-11-15-t1bkj7",
-   "tourId": "stpga-little-linksters",
-   "name": "Little Linksters - April Sound CC",
-   "startDate": "2026-11-15",
-   "courseName": "April Sound CC",
-   "city": "Montgomery",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-little-linksters-2026-11-15-jgq85y",
-   "tourId": "stpga-little-linksters",
-   "name": "Little Linksters - East River 9",
-   "startDate": "2026-11-15",
-   "courseName": "East River 9",
-   "city": "Houston",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-little-linksters-2026-11-15-ynmadt",
-   "tourId": "stpga-little-linksters",
-   "name": "Little Linksters - Forest Creek GC",
-   "startDate": "2026-11-15",
-   "courseName": "Forest Creek",
-   "city": "Round Rock",
-   "entryFee": 50,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "stpga-little-linksters-2026-11-15-9i3ril",
-   "tourId": "stpga-little-linksters",
-   "name": "Little Linksters - Llano Grande CC",
-   "startDate": "2026-11-15",
-   "courseName": "Llano Grande CC",
-   "city": "Mercedes",
-   "entryFee": 35,
-   "url": "https://www.stpgajuniorgolf.com/tournaments"
-  },
-  {
-   "id": "ntpga-medalist-2026-11-15-1idz40a",
-   "tourId": "ntpga-medalist",
-   "name": "Medalist Tour: East 605",
-   "startDate": "2026-11-15",
-   "courseName": "Lake Fork GC",
-   "city": "Emory",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "ntpga-medalist-2026-11-15-sbprji",
-   "tourId": "ntpga-medalist",
-   "name": "Medalist Tour: Metro 612",
-   "startDate": "2026-11-15",
-   "courseName": "Tangle Ridge GC",
-   "city": "Grand Prairie",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "ntpga-medalist-2026-11-15-1uvzrjl",
-   "tourId": "ntpga-medalist",
-   "name": "Medalist Tour: West 608",
-   "startDate": "2026-11-15",
-   "courseName": "Pampa CC",
-   "city": "Pampa",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "ntpga-prep-2026-11-15-wsox49",
-   "tourId": "ntpga-prep",
-   "name": "Prep Tour: East 505",
-   "startDate": "2026-11-15",
-   "courseName": "Lake Fork GC",
-   "city": "Emory",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "ntpga-prep-2026-11-15-1knao11",
-   "tourId": "ntpga-prep",
-   "name": "Prep Tour: Metro 529",
-   "startDate": "2026-11-15",
-   "courseName": "Prairie Lakes GC",
-   "city": "Grand Prairie",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "ntpga-prep-2026-11-15-i3luer",
-   "tourId": "ntpga-prep",
-   "name": "Prep Tour: West 509",
-   "startDate": "2026-11-15",
-   "courseName": "Pampa CC",
-   "city": "Pampa",
-   "url": "https://www.ntpgajuniorgolf.com/"
-  },
-  {
-   "id": "usk-dallas-2026-11-15-gu436v",
-   "tourId": "usk-dallas",
-   "name": "WestRidge Golf Course",
-   "startDate": "2026-11-15",
-   "courseName": "WestRidge Golf Course",
-   "registrationDeadline": "2026-11-12",
-   "url": "https://tournaments.uskidsgolf.com/tournaments/local/find-tournament/519046/westridge-golf-course",
-   "level": "Local"
-  },
   {
    "id": "ntpga-majors-2026-11-21-9ztigb",
    "tourId": "ntpga-majors",
