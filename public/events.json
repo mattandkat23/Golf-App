@@ -1,65 +1,65 @@
 {
- "generatedAt": "2026-12-25T17:15:29.655Z",
+ "generatedAt": "2026-12-26T16:27:56.402Z",
  "sources": {
   "usk-austin": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 1,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284862/austin: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpc3hnRT3rGcGeLnwjT\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284862/austin: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQenb9FnHhtLm5wpgt4o\"}"
   },
   "usk-dallas": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284874/dallas: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpckyEJhvcAxj2LHg3F\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284874/dallas: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQeoHZdE7xmEXQUmjhMs\"}"
   },
   "usk-houston": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 1,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284880/houston: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpdYWAmqPdstrVtVrhm\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284880/houston: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQep4cH3yg6MXZqNw4aG\"}"
   },
   "usk-san-antonio": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284902/san-antonio: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpeGo96R6yAk5ZdCeRG\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/284902/san-antonio: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQepmygbZMdkGdCrRt2Y\"}"
   },
   "usk-el-paso": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/496853/el-paso: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpexruNidB9pGVxTfoL\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/local/find-local-tour/496853/el-paso: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQeqWpdvTNxyoebhm87d\"}"
   },
   "usk-state": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/state: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpfgzCsAQf4wH58Ejym\"} | https://tournaments.uskidsgolf.com/tournaments/state/find-tournament/link-2025-26-schedule: 401 {\"type\":\"erro"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/state: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQerD2bsyx3JPXz1NCh7\"} | https://tournaments.uskidsgolf.com/tournaments/state/find-tournament/link-2025-26-schedule: 401 {\"type\":\"erro"
   },
   "usk-regional": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": true,
    "eventCount": 11,
-   "error": "https://tournaments.uskidsgolf.com/tournaments/regional: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpie6uGQFajQ2HRSVZj\"}"
+   "error": "https://tournaments.uskidsgolf.com/tournaments/regional: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQeu9V7WEdX8gS1wgmmC\"}"
   },
   "usk-world": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://tournaments.uskidsgolf.com/tournaments: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpk5HWZ9SuGQHZ4PbBR\"} | https://tournaments.uskidsgolf.com/sitemap: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"i"
+   "error": "https://tournaments.uskidsgolf.com/tournaments: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQevdT9HtF4KUY6LDZXP\"} | https://tournaments.uskidsgolf.com/sitemap: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"i"
   },
   "tga-ljt": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 1,
-   "error": "https://txga.org/ljt-landing-3/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpnVfGCLUAoDpPRXvG5\"} | https://txga.org/2026-event-calendar/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\""
+   "error": "https://txga.org/ljt-landing-3/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQey2yKD5DHTJEe9ptmX\"} | https://txga.org/2026-event-calendar/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\""
   },
   "hjgt": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 0,
-   "error": "https://tournaments.hjgt.org/Tournament: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpp2K2F3cY8TiS4LfXQ\"}"
+   "error": "https://tournaments.hjgt.org/Tournament: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQezRcraRnEU5tXbeZ65\"}"
   },
   "stpga-prestige": {
    "checkedAt": "2026-10-11T18:23:18.055Z",
@@ -97,10 +97,10 @@
    "eventCount": 25
   },
   "under-armour": {
-   "checkedAt": "2026-12-25T17:15:29.655Z",
+   "checkedAt": "2026-12-26T16:27:56.402Z",
    "ok": false,
    "eventCount": 2,
-   "error": "https://www.uagolftour.com/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNpmKkgFrd9Vyg1oVoUV\"}"
+   "error": "https://www.uagolftour.com/: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQewsgvbd9XkyX56ao4c\"}"
   },
   "ajga-invitational": {
    "checkedAt": "2026-10-11T21:21:30.719Z",
@@ -119,17 +119,6 @@
   }
  },
  "events": [
-  {
-   "id": "ajga-open-2026-11-21-l1yk8s",
-   "tourId": "ajga-open",
-   "name": "Rolex Tournament of Champions",
-   "startDate": "2026-11-21",
-   "endDate": "2026-11-25",
-   "courseName": "TPC San Antonio - Canyons Course",
-   "city": "San Antonio, TX",
-   "url": "https://www.ajga.org/tournaments/2026147",
-   "level": "Other"
-  },
   {
    "id": "under-armour-2026-11-25-s478ud",
    "tourId": "under-armour",
